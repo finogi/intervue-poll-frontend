@@ -1,0 +1,150 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.center {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 16px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+button.link {
+  background: transparent;
+  color: #6366f1;
+}
+
+button.back {
+  background: transparent;
+  color: #6366f1;
+  margin-bottom: 10px;
+}
+
+button.full {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.history-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.poll-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timer {
+  color: red;
+  font-weight: bold;
+}
+
+.option-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.option-card.disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.option-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.option-label {
+  background: #eef2ff;
+  color: #4f46e5;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.option-text {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #6366f1;
+  border-radius: 6px;
+}
+
+.chat-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #6366f1;
+  color: white;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.wait {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.history {
+  margin-top: 20px;
+}
+
+.history-item {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
